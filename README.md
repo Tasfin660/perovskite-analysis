@@ -17,16 +17,6 @@ energy.
 
 The dataset is treated as an oxide-materials dataset.
 
-## Tools used
-
-- Python
-- Jupyter Notebook
-- Matminer
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-
 ## What the notebook does
 
 1.  Loads and inspects the dataset.
